@@ -1,8 +1,5 @@
 name: Build
 
-# Har push va pull request da mod'ni build qiladi.
-# Natija: Actions -> run -> Artifacts ichida "borsik-client" (faqat asosiy .jar, sources emas).
-
 on:
   push:
     branches: [ "main", "master" ]
